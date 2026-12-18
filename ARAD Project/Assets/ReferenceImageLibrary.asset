@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: ReferenceImageLibrary
+  m_EditorClassIdentifier: Unity.XR.ARSubsystems::UnityEngine.XR.ARSubsystems.XRReferenceImageLibrary
+  m_GuidLow: 5400550318971605774
+  m_GuidHigh: 10250916745749818525
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 5520462416388957641
+      m_GuidHigh: 8822186266311718825
+    m_SerializedTextureGuid:
+      m_GuidLow: 3973475788332425193
+      m_GuidHigh: 1377740485120175753
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: donut
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5013791786240186067
+      m_GuidHigh: 11729748909193609147
+    m_SerializedTextureGuid:
+      m_GuidLow: 13849916523607266679
+      m_GuidHigh: 11694963732135253112
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: cyberpunkposter
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5730966003093225026
+      m_GuidHigh: 15813416774601283503
+    m_SerializedTextureGuid:
+      m_GuidLow: 11251374737861285036
+      m_GuidHigh: 11119209973565258586
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: driveLab
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5059988725343656174
+      m_GuidHigh: 11490772208172915642
+    m_SerializedTextureGuid:
+      m_GuidLow: 16160316289580962159
+      m_GuidHigh: 9392908104260580424
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: IGD
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4918273226868226110
+      m_GuidHigh: 14745001668161478792
+    m_SerializedTextureGuid:
+      m_GuidLow: 16943937551369725650
+      m_GuidHigh: 10809997382528895145
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: pong
+    m_Texture: {fileID: 0}
